@@ -85,4 +85,18 @@ export const GALLERY: GalleryItem[] = [
     aspect: "square",
     label: "Ocean Accent",
   },
+  {
+    id: "11",
+    src: "/images/gallery/11.png",
+    alt: "Mandelformade dusty mauve-naglar med kristaller på accentnaglar",
+    aspect: "square",
+    label: "Mauve Crystals",
+  },
+  {
+    id: "12",
+    src: "/images/gallery/12.png",
+    alt: "Vita mandelformade naglar med små svarta hjärtmotiv",
+    aspect: "square",
+    label: "Sweetheart",
+  },
 ];
