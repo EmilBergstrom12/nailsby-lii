@@ -46,15 +46,17 @@ export function Footer() {
                 {CONTACT.phoneDisplay}
               </a>
             </li>
-            <li>
-              <a
-                href={`mailto:${CONTACT.email}`}
-                className="inline-flex items-center gap-2 hover:text-ink"
-              >
-                <Mail size={14} strokeWidth={1.4} />
-                {CONTACT.email}
-              </a>
-            </li>
+            {CONTACT.email ? (
+              <li>
+                <a
+                  href={`mailto:${CONTACT.email}`}
+                  className="inline-flex items-center gap-2 hover:text-ink"
+                >
+                  <Mail size={14} strokeWidth={1.4} />
+                  {CONTACT.email}
+                </a>
+              </li>
+            ) : null}
           </ul>
         </div>
 

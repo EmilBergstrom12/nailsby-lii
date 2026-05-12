@@ -11,21 +11,21 @@ export type Treatment = {
 
 export const TREATMENTS: Treatment[] = [
   {
-    slug: "gelenaglar",
-    name: "Gelénaglar",
+    slug: "forlangning",
+    name: "Förlängning / Nytt set",
     description:
-      "Hållbara, eleganta gelénaglar formade och polerade för en perfekt finish som håller veckor.",
-    priceFrom: 550,
-    durationMin: 90,
+      "Skräddarsytt nytt set med förlängning — välj längd, form och böjning som passar dina händer.",
+    priceFrom: 600,
+    durationMin: 75,
     featured: true,
   },
   {
-    slug: "forlangning",
-    name: "Förlängning",
+    slug: "gelenaglar",
+    name: "Gelénaglar / Påfyllning",
     description:
-      "Skräddarsydd förlängning med tips eller form — välj längd och böjning som passar dina händer.",
-    priceFrom: 700,
-    durationMin: 120,
+      "Påfyllning av befintliga gelénaglar — perfekt finish som håller veckor framåt.",
+    priceFrom: 550,
+    durationMin: 60,
     featured: true,
   },
   {
@@ -34,31 +34,23 @@ export const TREATMENTS: Treatment[] = [
     description:
       "Mjuk ombre eller klassisk french med modern twist — diskret, tidlös och alltid lyxig.",
     priceFrom: 650,
-    durationMin: 105,
-  },
-  {
-    slug: "nail-art",
-    name: "Nail Art",
-    description:
-      "Unika designer med chrome, stenar, foliedetaljer eller handmålad konst — helt skräddarsytt.",
-    priceFrom: 750,
-    durationMin: 120,
-    featured: true,
-  },
-  {
-    slug: "aterbesok",
-    name: "Återbesök",
-    description:
-      "Fyllning och fräsch finish på dina befintliga naglar inom fyra veckor.",
-    priceFrom: 450,
     durationMin: 75,
   },
   {
-    slug: "manikyr",
-    name: "Manikyr",
+    slug: "nail-art",
+    name: "Nail art / Design",
     description:
-      "Vårdande manikyr med formning, nagelband, massage och färg eller polish.",
-    priceFrom: 400,
-    durationMin: 60,
+      "Unika designer med chrome, stenar, foliedetaljer eller handmålad konst — helt skräddarsytt.",
+    priceFrom: 700,
+    durationMin: 90,
+    featured: true,
+  },
+  {
+    slug: "gellack",
+    name: "Gellack",
+    description:
+      "Vårdande gellack på dina naturliga naglar — slitstark färg med hög glans.",
+    priceFrom: 450,
+    durationMin: 45,
   },
 ];

@@ -64,15 +64,17 @@ export function Contact() {
                     {CONTACT.phoneDisplay}
                   </a>
                 </li>
-                <li>
-                  <a
-                    href={`mailto:${CONTACT.email}`}
-                    className="flex items-center gap-3 hover:text-ink"
-                  >
-                    <Mail size={16} strokeWidth={1.5} className="text-rose-deep" />
-                    {CONTACT.email}
-                  </a>
-                </li>
+                {CONTACT.email ? (
+                  <li>
+                    <a
+                      href={`mailto:${CONTACT.email}`}
+                      className="flex items-center gap-3 hover:text-ink"
+                    >
+                      <Mail size={16} strokeWidth={1.5} className="text-rose-deep" />
+                      {CONTACT.email}
+                    </a>
+                  </li>
+                ) : null}
               </ul>
 
               <p className="mt-8 text-[0.7rem] uppercase tracking-[0.28em] text-rose-deep">

@@ -25,7 +25,7 @@ export function localBusinessJsonLd() {
     image: `${SITE.url}/opengraph-image`,
     url: SITE.url,
     telephone: CONTACT.phone,
-    email: CONTACT.email,
+    ...(CONTACT.email ? { email: CONTACT.email } : {}),
     priceRange: SITE.priceRange,
     address: {
       "@type": "PostalAddress",

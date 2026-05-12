@@ -102,11 +102,12 @@ export function About() {
             transition={{ duration: 0.9, delay: 0.15 }}
             className="mt-6 max-w-xl text-base leading-relaxed text-ink-soft sm:text-lg"
           >
-            Bakom NailsBy.Lii står {SITE.ownerName} — certifierad nagelterapeut med
-            ett brinnande intresse för detalj och design. Här får du naglar som
-            är gjorda för dig: trendiga, hållbara och tids­lösa på samma gång.
-            Salongen är liten, lugn och välkomnande, så att varje besök känns
-            som en stund för dig själv.
+            Jag heter {SITE.ownerName.split(" ")[0]} — certifierad
+            nagelterapeut, född och uppvuxen i {SITE.city}. NailsBy.Lii är
+            min lilla salong där jag får göra det jag älskar mest: skapa
+            unika designer med lugn, hantverk och mycket detalj. Här ska
+            varje besök kännas som en stund bara för dig — trendiga,
+            hållbara naglar med personlig service.
           </motion.p>
 
           <div className="mt-10 grid gap-4 sm:grid-cols-2">

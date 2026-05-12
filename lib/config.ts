@@ -6,7 +6,7 @@ export const SITE = {
   tagline: "Unika naglar med perfektion i varje detalj",
   description:
     "Certifierad nagelterapeut i Ängelholm. Skräddarsydda nageldesigner, gelénaglar, förlängning, nail art och återbesök — bokas enkelt via DM eller SMS.",
-  url: "https://nailsbylii.se", // TODO bekräfta slutgiltig domän
+  url: "https://nailsbylii.se",
   locale: "sv-SE",
   ownerName: "Lisa Tran",
   ownerTitle: "Certifierad nagelterapeut",
@@ -15,24 +15,19 @@ export const SITE = {
 };
 
 export const CONTACT = {
-  // TODO Lisa: fyll i ditt riktiga nummer i E.164-format (utan mellanslag)
-  phone: "+46700000000",
-  // Visningsformat för knappar/skyltar
-  phoneDisplay: "+46 70 000 00 00",
-  // TODO Lisa: din epost
-  email: "hej@nailsbylii.se",
+  phone: "+46736383004",
+  phoneDisplay: "073-638 30 04",
+  email: null as string | null,
 };
 
 export const SOCIAL = {
-  // TODO Lisa: bekräfta exakt Instagram-handle (utan @)
   instagram: "nailsby.lii",
-  // TODO Lisa: TikTok-handle om du har en (utan @), annars sätt null
-  tiktok: "nailsby.lii",
+  tiktok: null as string | null,
 };
 
 export const ADDRESS = {
   street: "Norra Sockerbruksgatan 1",
-  postalCode: "262 31", // TODO Lisa: bekräfta postnummer
+  postalCode: "262 63",
   city: "Ängelholm",
   country: "SE",
   // TODO Lisa: koordinater för korrekt karta (slå upp på maps.google.com)
