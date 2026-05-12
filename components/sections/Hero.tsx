@@ -105,7 +105,7 @@ export function Hero() {
             transition={{ duration: 1, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             className="mt-7 font-display text-[2.85rem] leading-[1.02] text-ink sm:text-6xl md:text-7xl lg:text-[5.5rem]"
           >
-            Unika naglar
+            Naglar i {SITE.city}
             <br />
             med <ChromeText as="span" className="italic font-display">perfektion</ChromeText>
             <br />
@@ -118,8 +118,9 @@ export function Hero() {
             transition={{ duration: 1, delay: 0.45 }}
             className="mt-7 max-w-md text-base leading-relaxed text-ink-soft sm:text-lg"
           >
-            Skräddarsydd nageldesign av {SITE.ownerName} i hjärtat av {SITE.city}.
-            Kvalitet, hygien och hantverk i varje besök.
+            NailsBy.Lii är nagelsalongen i hjärtat av {SITE.city} där{" "}
+            {SITE.ownerName} — certifierad nagelterapeut — skapar
+            skräddarsydda gelénaglar, förlängning och nail art.
           </motion.p>
 
           <motion.div

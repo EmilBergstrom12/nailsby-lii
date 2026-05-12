@@ -90,9 +90,9 @@ export function About() {
             transition={{ duration: 0.9, delay: 0.05 }}
             className="mt-4 font-display text-4xl leading-[1.05] text-ink sm:text-5xl md:text-6xl"
           >
-            Hantverk, hygien & en
+            Nagelsalong i {SITE.city}
             <br />
-            <span className="italic">personlig</span> upplevelse.
+            med <span className="italic">hantverk</span> & detalj.
           </motion.h2>
 
           <motion.p
@@ -104,10 +104,12 @@ export function About() {
           >
             Jag heter {SITE.ownerName.split(" ")[0]} — certifierad
             nagelterapeut, född och uppvuxen i {SITE.city}. NailsBy.Lii är
-            min lilla salong där jag får göra det jag älskar mest: skapa
-            unika designer med lugn, hantverk och mycket detalj. Här ska
-            varje besök kännas som en stund bara för dig — trendiga,
-            hållbara naglar med personlig service.
+            min lilla nagelsalong där jag får göra det jag älskar mest:
+            skapa unika nageldesigner med lugn, hantverk och mycket
+            detalj. Hit kommer kunder från hela nordvästra Skåne — från
+            Munka-Ljungby, Vejbystrand, Båstad och Höganäs — för
+            gelénaglar, förlängning, nail art och gellack med personlig
+            service.
           </motion.p>
 
           <div className="mt-10 grid gap-4 sm:grid-cols-2">

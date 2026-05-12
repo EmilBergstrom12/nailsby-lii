@@ -23,13 +23,13 @@ export function Treatments() {
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <SectionHeading
-          eyebrow="Behandlingar & priser"
+          eyebrow="Behandlingar & priser i Ängelholm"
           title={
             <>
               Skapad för dina <span className="italic">händer</span>
             </>
           }
-          description="Alla behandlingar utförs med högkvalitativa material och anpassas efter dina önskemål. Priser från — slutpris diskuteras vid bokning."
+          description="Gelénaglar, förlängning, nail art, ombré, french och gellack — alltid med högkvalitativa material och anpassat efter dina önskemål. Priser från, slutpris diskuteras vid bokning."
         />
 
         <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

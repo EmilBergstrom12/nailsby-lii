@@ -3,6 +3,7 @@ import { Nav } from "@/components/Nav";
 import { About } from "@/components/sections/About";
 import { Booking } from "@/components/sections/Booking";
 import { Contact } from "@/components/sections/Contact";
+import { Faq } from "@/components/sections/Faq";
 import { Gallery } from "@/components/sections/Gallery";
 import { Hero } from "@/components/sections/Hero";
 import { Reviews } from "@/components/sections/Reviews";
@@ -18,6 +19,7 @@ export default function Home() {
         <Treatments />
         <Gallery />
         <Reviews />
+        <Faq />
         <Booking />
         <Contact />
       </main>

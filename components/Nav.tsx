@@ -11,6 +11,7 @@ const LINKS = [
   { href: "#treatments", label: "Behandlingar" },
   { href: "#gallery", label: "Galleri" },
   { href: "#reviews", label: "Recensioner" },
+  { href: "#faq", label: "Vanliga frågor" },
   { href: "#contact", label: "Kontakt" },
 ];
 

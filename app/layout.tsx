@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
-import { SITE } from "@/lib/config";
-import { localBusinessJsonLd } from "@/lib/jsonld";
+import { SEARCH_KEYWORDS, SITE } from "@/lib/config";
+import { faqJsonLd, localBusinessJsonLd } from "@/lib/jsonld";
 import "./globals.css";
 
 const display = Cormorant_Garamond({
@@ -18,39 +18,47 @@ const sans = Inter({
   display: "swap",
 });
 
+const seoTitle = `${SITE.name} — Nagelsalong & nagelterapeut i ${SITE.city}`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: `${SITE.name} — ${SITE.tagline}`,
-    template: `%s · ${SITE.name}`,
+    default: seoTitle,
+    template: `%s · ${SITE.name} — Nagelsalong i ${SITE.city}`,
   },
   description: SITE.description,
   applicationName: SITE.name,
   authors: [{ name: SITE.ownerName }],
-  keywords: [
-    "nageltekniker Ängelholm",
-    "naglar Ängelholm",
-    "gelénaglar",
-    "nail art",
-    "nagelförlängning",
-    "NailsBy.Lii",
-    "Lisa Tran",
-  ],
+  creator: SITE.ownerName,
+  publisher: SITE.name,
+  keywords: [...SEARCH_KEYWORDS],
+  category: "beauty",
   openGraph: {
     type: "website",
     locale: "sv_SE",
     url: SITE.url,
-    title: `${SITE.name} — ${SITE.tagline}`,
+    title: seoTitle,
     description: SITE.description,
     siteName: SITE.name,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE.name} — ${SITE.tagline}`,
+    title: seoTitle,
     description: SITE.description,
   },
   alternates: {
     canonical: SITE.url,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 };
 
@@ -76,6 +84,12 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(localBusinessJsonLd()),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(faqJsonLd()),
           }}
         />
       </body>

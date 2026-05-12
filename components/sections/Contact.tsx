@@ -21,13 +21,13 @@ export function Contact() {
     <section id="contact" className="relative overflow-hidden py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <SectionHeading
-          eyebrow="Hitta hit"
+          eyebrow="Hitta nagelsalongen i Ängelholm"
           title={
             <>
               Välkommen till <span className="italic">salongen</span>
             </>
           }
-          description={`${ADDRESS.street}, ${ADDRESS.city}. Centralt och med gott om gratisparkering inom kvarteret.`}
+          description={`${ADDRESS.street}, ${ADDRESS.city}. Centralt belägen — gångavstånd från Ängelholms station med gratisparkering inom kvarteret.`}
         />
 
         <div className="mt-14 grid gap-8 md:grid-cols-12">

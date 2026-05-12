@@ -5,7 +5,7 @@ export const SITE = {
   name: "NailsBy.Lii",
   tagline: "Unika naglar med perfektion i varje detalj",
   description:
-    "Certifierad nagelterapeut i Ängelholm. Skräddarsydda nageldesigner, gelénaglar, förlängning, nail art och återbesök — bokas enkelt via DM eller SMS.",
+    "Nagelsalong i Ängelholm — NailsBy.Lii drivs av Lisa Tran, certifierad nagelterapeut. Gelénaglar, förlängning, nail art, ombré, french och gellack. Boka enkelt via DM eller SMS.",
   url: "https://nailsbylii.se",
   locale: "sv-SE",
   ownerName: "Lisa Tran",
@@ -13,6 +13,47 @@ export const SITE = {
   city: "Ängelholm",
   priceRange: "$$",
 };
+
+// Orter där kunder kommer ifrån — används i BeautySalon-schemats
+// `areaServed` för lokal SEO. Lägg gärna till fler orter Lisa
+// betjänar.
+export const AREAS_SERVED: ReadonlyArray<string> = [
+  "Ängelholm",
+  "Munka-Ljungby",
+  "Vejbystrand",
+  "Strövelstorp",
+  "Hjärnarp",
+  "Ödåkra",
+  "Höganäs",
+  "Båstad",
+  "Helsingborg",
+];
+
+// Söktermer som ska kunna ranka högt. Främst för meta keywords och
+// internt minne av vad copy ska täcka.
+export const SEARCH_KEYWORDS: ReadonlyArray<string> = [
+  "nagelsalong Ängelholm",
+  "naglar Ängelholm",
+  "göra naglar Ängelholm",
+  "nagelterapeut Ängelholm",
+  "nagelteknolog Ängelholm",
+  "boka naglar Ängelholm",
+  "gelénaglar Ängelholm",
+  "nagelförlängning Ängelholm",
+  "nail art Ängelholm",
+  "nageldesign Ängelholm",
+  "gellack Ängelholm",
+  "ombre naglar Ängelholm",
+  "french naglar Ängelholm",
+  "manikyr Ängelholm",
+  "Lisa Tran nagelterapeut",
+  "NailsBy.Lii",
+  "Nails By Lii",
+  "nagelsalong Munka-Ljungby",
+  "nagelsalong Vejbystrand",
+  "nagelsalong Båstad",
+  "nagelsalong nordvästra Skåne",
+];
 
 export const CONTACT = {
   phone: "+46736383004",
